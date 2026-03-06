@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="EMERALD BLOOM">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#134e4a" />
+      <stop offset="100%" stop-color="#052e2b" />
+    </linearGradient>
+    <radialGradient id="r" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.28)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0.45)" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)" />
+  <rect width="1200" height="900" fill="url(#r)" />
+  <circle cx="940" cy="180" r="180" fill="rgba(16,185,129,0.35)" />
+  <circle cx="300" cy="660" r="220" fill="rgba(5,150,105,0.28)" />
+  <text x="80" y="790" fill="rgba(229,255,241,0.82)" font-size="72" font-family="Arial, sans-serif" letter-spacing="5">EMERALD BLOOM</text>
+</svg>
